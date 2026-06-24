@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🍬 Sukkar</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+
+  <div class="lang">
+    <button onclick="setLang('ar')">AR</button>
+    <button onclick="setLang('en')">EN</button>
+  </div>
+
+  <h1 id="title">🍬 Sukkar</h1>
+
+  <p id="subtitle">
+    Sweet moments, unforgettable flavor.
+  </p>
+
+  <div class="cart">
+    🛒 <span id="cartText">Cart</span>
+    (<span id="cartCount">0</span>)
+  </div>
+
+</header>
+
+<input
+id="searchBox"
+type="text"
+placeholder="Search..."
+onkeyup="searchProducts()">
+
+<div class="filters">
+
+  <button onclick="filterProducts('all')">
+    All
+  </button>
+
+  <button onclick="filterProducts('Candy')">
+    Candy
+  </button>
+
+  <button onclick="filterProducts('Chocolate')">
+    Chocolate
+  </button>
+
+  <button onclick="filterProducts('Gift')">
+    Gift
+  </button>
+
+</div>
+
+<div class="products" id="products"></div>
+
+<div class="cart-box">
+
+  <h3 id="yourCart">
+    Your Cart
+  </h3>
+
+  <ul id="cartItems"></ul>
+
+  <div id="totalBox"></div>
+
+</div>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+<div class="admin-panel">
+
+<h2>Admin Panel</h2>
+
+<input
+id="newName"
+placeholder="Product Name">
+
+<input
+id="newPrice"
+type="number"
+placeholder="Price">
+
+<input
+id="newCategory"
+placeholder="Category">
+
+<input
+id="newImage"
+placeholder="images/photo.jpg">
+
+<button onclick="addProduct()">
+Add Product
+</button>
+
+</div>
+<input
+id="productIndex"
+type="number"
+placeholder="Product Number">
+
+<button onclick="editProduct()">
+Edit Product
+</button>
